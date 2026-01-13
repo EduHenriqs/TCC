@@ -1,0 +1,16 @@
+/* src/styles/ckeditor-theme-light.css */
+
+/* sobrescreva variáveis usadas pelo tema Lark */
+:root,
+[data-bs-theme="light"] {
+  --ck-color-base-background: var(--bs-body-bg);
+  --ck-color-base-foreground: var(--bs-body-color);
+  --ck-color-toolbar-background: #ffffff;
+  --ck-color-toolbar-border: rgba(0,0,0,0.08);
+  --ck-color-text: var(--bs-body-color);
+  --ck-color-input-background: var(--bs-body-bg);
+  /* adicione/ajuste outras variáveis conforme necessário (veja docs do CKEditor) */
+}
+
+/* Importe o css do tema Lark (o postcss/themeImporter do webpack tratará corretamente) */
+@import '@ckeditor/ckeditor5-theme-lark/dist/index.css';
